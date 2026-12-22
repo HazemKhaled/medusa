@@ -1,5 +1,15 @@
 # @medusajs/workflows
 
+## 2.25.2
+
+### Patch Changes
+
+- [#18375](https://github.com/medusajs/medusa/pull/18375) [`4b13a9a`](https://github.com/medusajs/medusa/commit/4b13a9a84234a5995aa40be01ff5a32838d98f43) Thanks [@sradevski](https://github.com/sradevski)! - chore(utils,framework,workflow-engine,workflows): move the workflow engine's generic dispatch code (SQL client, notifiers, periodic tasks, claiming and polling) into `@medusajs/utils/distributed-dispatcher`, and its dedicated Postgres pool into `ModulesSdkUtils`, shared per database and Redis URL in a process
+
+- Updated dependencies [[`4b13a9a`](https://github.com/medusajs/medusa/commit/4b13a9a84234a5995aa40be01ff5a32838d98f43), [`4b13a9a`](https://github.com/medusajs/medusa/commit/4b13a9a84234a5995aa40be01ff5a32838d98f43)]:
+  - @medusajs/workflow-engine@2.25.2
+  - @medusajs/framework@2.25.2
+
 ## 2.25.1
 
 ### Patch Changes

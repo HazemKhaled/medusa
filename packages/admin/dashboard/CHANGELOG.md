@@ -1,5 +1,17 @@
 # @medusajs/dashboard
 
+## 2.25.2
+
+### Patch Changes
+
+- [#17229](https://github.com/medusajs/medusa/pull/17229) [`5bde1e5`](https://github.com/medusajs/medusa/commit/5bde1e5a531f9928140d423f965378fd3ab3d6b1) Thanks [@RAmPAtel007](https://github.com/RAmPAtel007)! - fix(dashboard): correct reversed date sorting labels in the admin
+
+- Updated dependencies []:
+  - @medusajs/admin-shared@2.25.2
+  - @medusajs/js-sdk@2.25.2
+  - @medusajs/icons@2.25.2
+  - @medusajs/ui@4.3.9
+
 ## 2.25.1
 
 ### Patch Changes

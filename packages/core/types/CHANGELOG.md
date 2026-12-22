@@ -1,5 +1,7 @@
 # @medusajs/types
 
+## 2.25.2
+
 ## 2.25.1
 
 ### Patch Changes

@@ -1,5 +1,12 @@
 # @medusajs/cache-inmemory
 
+## 2.25.2
+
+### Patch Changes
+
+- Updated dependencies [[`4b13a9a`](https://github.com/medusajs/medusa/commit/4b13a9a84234a5995aa40be01ff5a32838d98f43)]:
+  - @medusajs/framework@2.25.2
+
 ## 2.25.1
 
 ### Patch Changes

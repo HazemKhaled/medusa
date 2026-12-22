@@ -1,5 +1,38 @@
 # integration-tests-http
 
+## 1.1.44
+
+### Patch Changes
+
+- Updated dependencies [[`4b13a9a`](https://github.com/medusajs/medusa/commit/4b13a9a84234a5995aa40be01ff5a32838d98f43), [`4b13a9a`](https://github.com/medusajs/medusa/commit/4b13a9a84234a5995aa40be01ff5a32838d98f43), [`351590b`](https://github.com/medusajs/medusa/commit/351590bd735c35abdb756cbd0cebb2623de5d074)]:
+  - @medusajs/utils@2.25.2
+  - @medusajs/framework@2.25.2
+  - @medusajs/workflows@2.25.2
+  - @medusajs/medusa@2.25.2
+  - @medusajs/modules-sdk@2.25.2
+  - @medusajs/event-bus-redis@2.25.2
+  - @medusajs/core-flows@2.25.2
+  - @medusajs/test-utils@2.25.2
+  - @medusajs/api-key@2.25.2
+  - @medusajs/auth@2.25.2
+  - @medusajs/cache-inmemory@2.25.2
+  - @medusajs/customer@2.25.2
+  - @medusajs/event-bus-local@2.25.2
+  - @medusajs/fulfillment@2.25.2
+  - @medusajs/inventory@2.25.2
+  - @medusajs/pricing@2.25.2
+  - @medusajs/product@2.25.2
+  - @medusajs/promotion@2.25.2
+  - @medusajs/fulfillment-manual@2.25.2
+  - @medusajs/region@2.25.2
+  - @medusajs/stock-location@2.25.2
+  - @medusajs/store@2.25.2
+  - @medusajs/tax@2.25.2
+  - @medusajs/translation@2.25.2
+  - @medusajs/user@2.25.2
+  - @medusajs/cloud@2.25.2
+  - @medusajs/loyalty-plugin@2.25.2
+
 ## 1.1.43
 
 ### Patch Changes
